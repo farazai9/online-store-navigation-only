@@ -1,0 +1,52 @@
+html {
+  
+  font-family: "Rubik", sans-serif;
+  scroll-behavior: smooth;
+}
+
+#home h1{
+  color:white;
+}
+
+#navigation{
+  display:flex;
+  gap:23%;
+  align-items:center;
+  position:sticky;
+  top:0;
+  z-index:5;
+  background:black;
+}
+
+ul{
+  display:flex;
+  margin-bottom:5px;
+  margin-top:2px;
+}
+
+
+li {
+  list-style: none;
+}
+
+a {
+  font: inherit;
+  text-decoration: none;
+  font-size:18px;
+  text-align:center;
+  background-color:whitesmoke;
+  color:#80ffff;
+  padding:20px;
+  border:3px solid black;
+  margin-left:5px;
+}
+
+a:hover{
+  background-color:lightgray;
+  color:#d966ff;
+}
+
+#logo{
+  margin-bottom:-40px;
+  margin-top:-20px;
+}
